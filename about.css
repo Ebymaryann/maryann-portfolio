@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff; 
+    letter-spacing: 1px;
+}
+
+
+/* Nav bar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 60px 40px;
+}
+ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+ul a{
+    text-decoration: none;
+    color: white;
+}
+
+/* ABOUT */
+.about-section {
+    padding: 60px 80px;
+}
+
+.about-content {
+    display: flex;
+    gap: 300px;
+}
+
+.about-text {
+    width: 500px;
+}
+.about-content h2{
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.about-text h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.about-actions {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn {
+    background: #c9f25f;
+    color: #000;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.about-actions i {
+    color: #c9f25f;
+    font-size: 18px;
+}
+
+/* IMAGE */
+.about-image {
+    width: 300px;
+    background: #d9d9d9;
+    padding: 20px;
+    border-radius: 12px;
+    position: relative;
+    margin: 50px 350px;
+}
+
+.about-image img {
+    width: 250px;
+    border-radius: 12px;
+}
+
+/* CAPABILITIES */
+.capabilities-section {
+    display: flex;
+    gap: 210px;
+    padding: 60px 80px;
+    border-top: 1px solid #222;
+}
+.capabilities-container{
+    width: 450px;
+}
+
+.capabilities-section h2 {
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.capabilities-container p {
+    max-width: 600px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 500px;
+}
+
+.skills span {
+    border: 1px solid #333;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* EXPERIENCE */
+.experience-section {
+    display: flex;
+    gap: 250px;
+    padding: 60px 80px;
+    border-top: 1px solid #222;
+
+    display: flex;
+    gap: 250px;
+    padding: 60px 80px;
+    border-top: 1px solid #222;
+}
+
+.experience-section h2 {
+    width: 300px;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.experience-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.experience-item h4 {
+    margin-bottom: 8px;
+}
+
+.experience-item p {
+    color: #ccc;
+    max-width: 600px;
+}
+
+.experience-item span {
+    color: #999;
+    font-size: 14px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    min-height: 100vh;
+    padding: 60px 80px;
+    display: flex;
+    align-items: center;
+}
+
+.contact-container {
+    display: flex;
+    width: 100%;
+    gap: 80px;
+}
+
+/* LEFT */
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.contact-info a {
+    color: #c9f25f;
+    text-decoration: none;
+}
+
+.social-icons {
+    margin: 25px 0;
+}
+
+.social-icons a {
+    color: #c9f25f;
+    margin-right: 15px;
+    font-size: 18px;
+}
+
+.contact-info small {
+    color: #666;
+}
+
+/* RIGHT */
+.contact-form {
+    flex: 1;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin: 15px 0 5px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background-color: #1a1a1a;
+    border: none;
+    padding: 12px;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    margin-top: 25px;
+    width: 120px;
+    padding: 12px;
+    background-color: #c9f25f;
+    color: #000;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
