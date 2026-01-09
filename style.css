@@ -2,20 +2,28 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 body{
     background-color: black;
     color: white;
-    font-family: Arial, sans-serif;
     line-height: 1.6;
 }
+
+.hamburger {
+    display: none;
+  }
+  
+  
 header{
     padding-bottom: 30px;
     border-bottom: 1px solid #222;
 }
 .container{
+    max-width: 1200px;
+    width: 100%;
+    padding: 40px 16px;
     margin: 0 auto;
-    width: 1200px;
 }
 .logo {
     font-size: 1.5rem;
@@ -28,11 +36,11 @@ nav{
     justify-content: space-between;
     font-size: 20px;
     font-weight: 400;
-    padding: 50px 20px;
+    width: 100%;
 }
 ul{
     display: flex;
-    gap: 10px;
+    gap: 20px;
     list-style: none;
 }
 ul a{
@@ -84,7 +92,7 @@ hr{
     margin-bottom: 20px;
 }
 h2{
-    font-size: 30px;
+    font-size: 25px;
 }
 #project{
     padding-bottom: 30px;
@@ -147,6 +155,9 @@ h2{
     align-items: center;
     padding: 60px 80px;
     border-bottom: 1px solid #222;
+}
+.mobile-only {
+    display: none;
 }
 
 .contact-section {
@@ -232,4 +243,179 @@ h2{
     border-radius: 25px;
     cursor: pointer;
     font-weight: bold;
+}
+
+/* RESPONSIVE */
+
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAV */
+    nav {
+        position: relative;
+        padding: 20px 16px;
+    }
+
+
+    .hamburger {
+        display: block;
+        width: 35px;
+        cursor: pointer;
+        margin: 0px;
+       
+      }
+
+      .hamburger.active .bar1 {
+        transform: translateY(11px) rotate(-45deg);
+      }
+      
+      .hamburger.active .bar2 {
+        opacity: 0;
+      }
+      
+      .hamburger.active .bar3 {
+        transform: translateY(-11px) rotate(45deg);
+      }
+      
+      .bar {
+        width: 35px;
+        height: 5px;
+        background-color: #fff;
+        margin: 6px 0;
+        transition: 0.4s;
+      }
+      ul.show {
+        display: flex;
+        flex-direction: column;
+    }
+
+      ul{
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background-color: #000;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px 0;
+        
+      }
+
+    /* HERO */
+    .hero {
+        width: 100%;
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 20px;
+        text-align: left;
+
+        margin-top: 60px;
+        transition: margin-top 0.3s ease;
+    }
+
+    .menu-open + .hero {
+        margin-top: 300px; 
+    }
+    .Hero-text {
+        margin-top: 50px;
+        width: 100%;
+    }
+
+    .hero-heading {
+        font-size: 36px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* PROJECT */
+    .project {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 16px;
+    }
+
+    .project-text,
+    .project-heading {
+        width: 100%;
+    }
+
+    .project-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .project-image img {
+        width: 100%;
+        height: auto;
+        position: static;
+        transform: none;
+        padding: 0;
+    }
+    .project-link a {
+        font-size: 13px;
+    }
+
+    /* ABOUT */
+    .about-container {
+        flex-direction: column-reverse;
+        padding: 40px 30px;
+    }
+
+    .feature{
+        display: flex;
+    }
+
+    .head {
+        display: none;
+    }
+
+    .about-heading{
+        font-size: 18px;
+    }
+
+    .mobile-only {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    
+    .about-image img {
+        width: 100%;
+        max-width: 280px;
+        border-radius: 12px;
+    }
+
+    /* CONTACT */
+    .contact-section {
+        padding: 40px 16px;
+        min-height: auto;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-info h1 {
+        font-size: 32px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }   
+
 }

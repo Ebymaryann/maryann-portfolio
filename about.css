@@ -8,7 +8,6 @@
 body {
     background-color: #000;
     color: #fff;
-    font-family: Arial, sans-serif;
     line-height: 1.6;
 }
 
@@ -21,21 +20,26 @@ body {
 
 
 /* Nav bar */
-nav{
+
+nav {
     display: flex;
     justify-content: space-between;
-    font-size: 20px;
-    font-weight: 400;
-    padding: 60px 40px;
+    padding: 40px 80px;
 }
+
+
 ul{
     display: flex;
-    gap: 10px;
+    gap: 20px;
     list-style: none;
 }
 ul a{
     text-decoration: none;
     color: white;
+}
+
+.hamburger{
+    display: none;
 }
 
 /* ABOUT */
@@ -45,8 +49,11 @@ ul a{
 
 .about-content {
     display: flex;
-    gap: 300px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
 }
+
 
 .about-text {
     width: 500px;
@@ -73,6 +80,7 @@ ul a{
     gap: 15px;
 }
 
+
 .btn {
     background: #c9f25f;
     color: #000;
@@ -84,7 +92,7 @@ ul a{
 
 .about-actions i {
     color: #c9f25f;
-    font-size: 18px;
+    font-size: 28px;
 }
 
 /* IMAGE */
@@ -163,6 +171,7 @@ ul a{
     display: flex;
     justify-content: space-between;
     margin-bottom: 25px;
+    gap: 20px;
 }
 
 .experience-item h4 {
@@ -176,7 +185,7 @@ ul a{
 
 .experience-item span {
     color: #999;
-    font-size: 14px;
+    font-size: 15px;
 }
 
 
@@ -187,6 +196,7 @@ ul a{
     padding: 60px 80px;
     display: flex;
     align-items: center;
+    border-top: 1px solid #222;
 }
 
 .contact-container {
@@ -268,3 +278,161 @@ ul a{
 }
 
 /* RESPONSIVE */
+
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    
+    /* NAV */
+    nav {
+        position: relative;
+        padding: 20px 16px;
+    }
+
+
+    .hamburger {
+        display: block;
+        width: 35px;
+        cursor: pointer;
+        margin: 0px;
+       
+      }
+      
+      .bar {
+        width: 35px;
+        height: 5px;
+        background-color: #fff;
+        margin: 6px 0;
+        transition: 0.4s;
+      }
+
+      .hamburger.active .bar1 {
+        transform: translateY(11px) rotate(-45deg);
+      }
+      
+      .hamburger.active .bar2 {
+        opacity: 0;
+      }
+      
+      .hamburger.active .bar3 {
+        transform: translateY(-11px) rotate(45deg);
+      }
+      
+      ul.show {
+        display: flex;
+        flex-direction: column;
+    }
+
+      ul{
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background-color: #000;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px 0;
+        
+      }
+
+    /* ABOUT SECTION */
+    .about-section {
+        padding: 40px 20px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: 35px;
+    }
+
+    .about-text h3 {
+        font-size: 18px;
+    }
+
+    .about-actions {
+        gap: 25px;
+        flex-wrap: wrap;
+        padding-bottom: 20px;
+    }
+
+    .about-actions i{
+       font-size: 28px;
+    }
+    /* IMAGE */
+    .about-image {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .about-image img {
+        width: 200px;
+    }
+
+    /* CAPABILITIES */
+    .capabilities-section {
+        flex-direction: column;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .capabilities-container {
+        width: 100%;
+    }
+
+    .skills {
+        width: 100%;
+    }
+
+    /* EXPERIENCE */
+    .experience-section {
+        flex-direction: column;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .experience-section h2 {
+        width: 100%;
+        font-size: 26px;
+    }
+
+    .experience-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* CONTACT */
+    .contact-section {
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-info h1 {
+        font-size: 26px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
